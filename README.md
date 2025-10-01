@@ -2,7 +2,7 @@
 
 ## Features
 - [ ] Cross-Platform
-	- [ ] Linux (WIP)
+	- [x] Linux
 	- [ ] Windows
 	- [ ] PSP
 	- [ ] HTML/JS
