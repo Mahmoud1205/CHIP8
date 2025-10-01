@@ -3,3 +3,4 @@ out
 lib
 include
 bin
+.vscode/settings.json
